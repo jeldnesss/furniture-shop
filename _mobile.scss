@@ -1,0 +1,186 @@
+@media (max-width: 767px) {
+    .center{
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+    .header{
+        &__container{
+            padding-top: 32px;
+        }
+        
+        &__logo-img{
+            width: 99px;
+        }
+        &__hr{
+            display: none;
+        }
+    }
+    .nav{
+        &__input{
+            display: none;
+        }
+        &__list{
+            display: none;
+        }
+    }
+    .nav-mobile{
+        display: flex;
+        align-items: center;
+        gap: 32px;
+    }
+    .head{
+        &__text{
+            font-size: 16px;
+            line-height: 200%;
+            text-align: center;
+        }
+        &__link{
+            font-size: 14px;
+            line-height: 171%;
+            text-align: center;
+        }
+    }
+    .catalog__head-title{
+        font-size: 48px;
+        text-align: center;
+    }
+    .for-box__title{
+        padding-top: 32px;
+        font-size: 24px;
+    }
+    .for{
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        &__item{
+            grid-column: 1 / -1;
+            height: 375px;
+            font-size: 28px;
+        }
+        &__item_big{
+            height: 243px;
+        }
+
+    }
+    .product{
+        &__name{
+            font-size: 18px;
+            margin: 9px 0 4px 0;
+        }
+        &__sale{
+            font-size: 18px;
+        }
+        &__cost{
+            font-size: 18px;
+        }
+        &__description{
+            margin-bottom: 8px;
+        }
+    }
+    .footer{
+        padding-bottom: 33px;
+        &__container{
+            justify-content: center;
+
+            row-gap: 70px;
+        }
+        &__box{
+            gap: 100px;
+        }
+    }
+    .special-offers{
+        &__title{
+            font-size: 24px;
+            margin-top: 32px;
+        }
+    }
+    .product-list{
+        justify-content: center;
+    }
+    .catalog{
+        
+        &__title{
+            font-size: 24px;
+            margin-top: 32px;
+        }
+    }
+    .catalog-header{
+        &__container{
+            padding-top: 32px;
+        }
+        &__nav-input{
+            display: none;
+        }
+        &__nav-list{
+            display: none;
+        }
+        &__head{
+            padding-top: 82px;
+            text-align: center;
+        }
+        &__title{
+            font-size: 48px;
+            text-align: center;
+        }
+    }
+    .catalog-navigation{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        &__filtering{
+            flex-direction: column-reverse;
+        }
+    }
+    .main-form{
+        width: 286px;
+        height: 910px;
+        top: 152px;
+        left: 16px;
+
+        &__container{
+            flex-direction: column;
+            gap: 32px;
+        }
+        &__button{
+            margin-top: 36px;
+            
+        }
+    }
+
+    .cart{
+        margin-top: 92px;
+        &__heading{
+            font-size: 48px;
+            text-align: center;
+        }
+        &__img{
+            display: none;
+        }
+        &__name{
+            font-size: 18px;
+        }
+        &__text{
+            font-size: 12px;
+        }
+        &__item{
+            max-width: 343px;
+        }
+        &__name_box{
+            display: none;
+        }
+        &__btn{
+            width: 164px;
+        }
+        &__btns_box{
+            justify-content: center;
+        }
+        &__form{
+            
+            width: 343px;
+        }
+    }
+
+    .special-offers__title{
+        margin-top: 48px;
+    }
+
+}

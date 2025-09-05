@@ -1,0 +1,83 @@
+/* Reset and base styles */
+* {
+	padding: 0;
+	margin: 0;
+	border: 0;
+	box-sizing: border-box;
+}
+
+*::before,
+*::after {
+	box-sizing: inherit;
+}
+
+/* Links — подчёркивание сохраняется */
+a {
+	color: inherit;
+	text-decoration: inherit;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6, p {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+/* Lists */
+ul, ol {
+	list-style: none;
+}
+
+/* Layout elements */
+header, nav, footer, main, section, aside {
+	display: block;
+}
+
+/* Images */
+img, svg {
+	max-width: 100%;
+	height: auto;
+	vertical-align: top;
+}
+
+/* Forms */
+input, textarea, button, select {
+	font: inherit;
+	color: inherit;
+	background: none;
+	border: none;
+}
+
+input::-ms-clear {
+	display: none;
+}
+
+button, input[type="submit"] {
+	cursor: pointer;
+}
+
+button::-moz-focus-inner {
+	border: 0;
+	padding: 0;
+}
+
+input:focus, button:focus, textarea:focus {
+	outline: none;
+}
+
+label {
+	cursor: pointer;
+}
+
+legend {
+	display: block;
+}
+
+input[type='file'] {
+	max-width: 100%;
+}
+
+/* Address */
+address {
+	font-style: normal;
+}
